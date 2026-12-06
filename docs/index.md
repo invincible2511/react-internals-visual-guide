@@ -1,0 +1,40 @@
+---
+title: How React works under the hood - a visual guide to React internals
+description: How React works under the hood - rendering, reconciliation, keys, Fiber, hooks, effects, memoization and Suspense, explained with diagrams and examples.
+---
+
+# How React works under the hood
+
+A visual guide to React internals for developers who already use React and want an accurate mental model of what happens between `setState` and the pixels on screen. Written for React 19 (checked against 19.3). Every claim about public behaviour links to react.dev; every claim about internals is labelled as such.
+
+## Chapters
+
+1. [How React rendering works: elements, render and commit](chapters/01-render-and-commit.md): rendering calculates the UI; committing changes the DOM, often not at all.
+2. [How React reconciliation works: diffing, keys and state](chapters/02-reconciliation-and-keys.md): type and key at a position decide whether state is kept or reset.
+3. [React Fiber explained: the fiber tree and the work loop](chapters/03-fiber-and-work-loop.md): the linked tree, current vs work-in-progress, and the begin/complete loop.
+4. [How React state updates work: batching and the update queue](chapters/04-state-updates-and-batching.md): state as a snapshot, updater functions, automatic batching.
+5. [How React hooks work: why the rules of hooks exist](chapters/05-hooks-as-a-list.md): hooks are matched by call order on a per-component list.
+6. [useEffect vs useLayoutEffect: effect timing, cleanup and Strict Mode](chapters/06-effects-lifecycle.md): when effects run relative to paint, and what Strict Mode adds.
+7. [React memo, useMemo and useCallback: when memoization helps](chapters/07-memoization.md): what `memo` compares, context, and React Compiler.
+8. [React Suspense and transitions explained: concurrent rendering](chapters/08-suspense-and-transitions.md): fallbacks, transitions and interruptible rendering.
+
+## How each chapter works
+
+Each chapter has a short explanation, diagrams, a small runnable example, common misconceptions, a few self-check questions with hidden answers, and references to official sources.
+
+## Running the examples
+
+The examples live in the [`examples/` folder on GitHub](https://github.com/invincible2511/react-internals-visual-guide/tree/main/examples). They are Vite + React 19 apps that share one npm workspace:
+
+```bash
+git clone https://github.com/invincible2511/react-internals-visual-guide.git
+cd react-internals-visual-guide/examples
+npm install
+npm run dev -w 01-render-and-commit
+```
+
+Open the browser console: most examples log what React is doing.
+
+## License
+
+Text and diagrams are [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); code is MIT. This project is independent and not affiliated with the React team.

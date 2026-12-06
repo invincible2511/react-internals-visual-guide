@@ -1,0 +1,24 @@
+# Examples
+
+One small Vite + React 19 app per chapter. They share one npm workspace, so a single install covers all of them. Node.js 20.19 or newer is required.
+
+```bash
+npm install
+npm run dev -w 01-render-and-commit
+npm run build   # builds every example
+```
+
+| Folder | Chapter | What it shows |
+|---|---|---|
+| `01-render-and-commit` | [1](../docs/chapters/01-render-and-commit.md) | Renders vs actual DOM mutations, counted with a `MutationObserver` |
+| `02-reconciliation-and-keys` | [2](../docs/chapters/02-reconciliation-and-keys.md) | Index keys vs id keys, type changes resetting state, a key used as a reset |
+| `03-fiber-and-work-loop` | [3](../docs/chapters/03-fiber-and-work-loop.md) | A live fiber tree, its alternate, and the begin/complete visit order |
+| `04-state-updates-and-batching` | [4](../docs/chapters/04-state-updates-and-batching.md) | Values vs updater functions, automatic batching, `flushSync` |
+| `05-hooks-as-a-list` | [5](../docs/chapters/05-hooks-as-a-list.md) | A toy hook list, the real one on a fiber, and React's errors for conditional hooks |
+| `06-effects-lifecycle` | [6](../docs/chapters/06-effects-lifecycle.md) | Effect and cleanup order, with and without Strict Mode |
+| `07-memoization` | [7](../docs/chapters/07-memoization.md) | When `memo`, `useMemo` and `useCallback` skip work and when they cannot |
+| `08-suspense-and-transitions` | [8](../docs/chapters/08-suspense-and-transitions.md) | Suspense with and without `startTransition`, and `useDeferredValue` |
+
+Use `npm run dev`. Several examples show development-only behaviour or print component names, which production builds minify.
+
+Examples 03 and 05 read private React internals to make them visible. That code is a learning aid tested against react-dom 19.3 and must not be used in applications.

@@ -1,0 +1,68 @@
+site_name: How React works under the hood
+site_description: A visual guide to React internals - rendering, reconciliation, keys, Fiber, hooks, effects, memoization and Suspense, with diagrams and runnable examples.
+site_author: Ajinkya Pawar
+site_url: https://invincible2511.github.io/react-internals-visual-guide/
+repo_url: https://github.com/invincible2511/react-internals-visual-guide
+repo_name: invincible2511/react-internals-visual-guide
+edit_uri: edit/main/docs/
+docs_dir: docs
+copyright: Text CC BY 4.0, code MIT. Copyright 2026 Ajinkya Pawar. Not affiliated with the React team.
+
+theme:
+  name: material
+  language: en
+  features:
+    - navigation.instant
+    - navigation.footer
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - content.action.edit
+    - toc.follow
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-4
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-7
+        name: Switch to light mode
+
+plugins:
+  - search
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+
+nav:
+  - Home: index.md
+  - Chapters:
+      - 1. Render and commit: chapters/01-render-and-commit.md
+      - 2. Reconciliation and keys: chapters/02-reconciliation-and-keys.md
+      - 3. Fiber and the work loop: chapters/03-fiber-and-work-loop.md
+      - 4. State updates and batching: chapters/04-state-updates-and-batching.md
+      - 5. Hooks and the rules of hooks: chapters/05-hooks-as-a-list.md
+      - 6. Effects lifecycle: chapters/06-effects-lifecycle.md
+      - 7. Memoization: chapters/07-memoization.md
+      - 8. Suspense and transitions: chapters/08-suspense-and-transitions.md
