@@ -1,12 +1,12 @@
 site_name: How React works under the hood
 site_description: A visual guide to React internals - rendering, reconciliation, keys, Fiber, hooks, effects, memoization and Suspense, with diagrams and runnable examples.
-site_author: Ajinkya Pawar
+site_author: Ajinkya Ashokrao Pawar
 site_url: https://invincible2511.github.io/react-internals-visual-guide/
 repo_url: https://github.com/invincible2511/react-internals-visual-guide
 repo_name: invincible2511/react-internals-visual-guide
 edit_uri: edit/main/docs/
 docs_dir: docs
-copyright: Text CC BY 4.0, code MIT. Copyright 2026 Ajinkya Pawar. Not affiliated with the React team.
+copyright: Text CC BY 4.0, code MIT. Copyright 2026 Ajinkya Ashokrao Pawar. Not affiliated with the React team.
 
 theme:
   name: material
