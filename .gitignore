@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.next/
+site/
+.venv/
+venv/
+*.log
+.DS_Store
+Thumbs.db

@@ -1,0 +1,22 @@
+{
+  "name": "react-internals-visual-guide-examples",
+  "private": true,
+  "description": "Runnable examples for the React internals visual guide. One install covers every example.",
+  "license": "MIT",
+  "workspaces": [
+    "01-render-and-commit",
+    "02-reconciliation-and-keys",
+    "03-fiber-and-work-loop",
+    "04-state-updates-and-batching",
+    "05-hooks-as-a-list",
+    "06-effects-lifecycle",
+    "07-memoization",
+    "08-suspense-and-transitions"
+  ],
+  "scripts": {
+    "build": "npm run build --workspaces --if-present"
+  },
+  "engines": {
+    "node": ">=20.19"
+  }
+}

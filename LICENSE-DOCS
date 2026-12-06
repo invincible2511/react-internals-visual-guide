@@ -1,0 +1,21 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Copyright (c) 2026 Ajinkya Pawar
+
+The written content of this repository (the Markdown files in docs/, the
+README and CONTRIBUTING files, and the diagrams embedded in them) is licensed
+under the Creative Commons Attribution 4.0 International License.
+
+You are free to share and adapt the material for any purpose, including
+commercially, as long as you give appropriate credit, provide a link to the
+license, and indicate if changes were made.
+
+Full legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+Summary: https://creativecommons.org/licenses/by/4.0/
+
+Source code (everything under examples/ and any code in .github/) is licensed
+separately under the MIT License; see LICENSE-CODE. Code snippets that appear
+inside the docs may also be used under the MIT License.
+
+React is a trademark of Meta Platforms, Inc. This project is independent and
+is not affiliated with or endorsed by Meta or the React team.
