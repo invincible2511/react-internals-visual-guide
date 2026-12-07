@@ -18,6 +18,7 @@ npm run build   # builds every example
 | `06-effects-lifecycle` | [6](../docs/chapters/06-effects-lifecycle.md) | Effect and cleanup order, with and without Strict Mode |
 | `07-memoization` | [7](../docs/chapters/07-memoization.md) | When `memo`, `useMemo` and `useCallback` skip work and when they cannot |
 | `08-suspense-and-transitions` | [8](../docs/chapters/08-suspense-and-transitions.md) | Suspense with and without `startTransition`, and `useDeferredValue` |
+| `09-context-propagation` | [9](../docs/chapters/09-context-propagation.md) | Which components re-render on a context change, inline vs memoized values, one context vs two |
 
 Use `npm run dev`. Several examples show development-only behaviour or print component names, which production builds minify.
 

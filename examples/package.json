@@ -11,7 +11,8 @@
     "05-hooks-as-a-list",
     "06-effects-lifecycle",
     "07-memoization",
-    "08-suspense-and-transitions"
+    "08-suspense-and-transitions",
+    "09-context-propagation"
   ],
   "scripts": {
     "build": "npm run build --workspaces --if-present"

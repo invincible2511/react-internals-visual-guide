@@ -41,7 +41,7 @@ flowchart TD
 
 A memoized component still re-renders when its own state changes, and when a context it reads with `useContext` changes. React compares the provider's `value` with `Object.is`; if it is a new object, every component that reads that context re-renders, even if `memo` sits between them and the provider. Components that do not read the context are not affected.
 
-That is why a context value built inline, such as `<ThemeContext value={{ theme, setTheme }}>`, re-renders every reader whenever the provider's parent renders. Wrapping the object in `useMemo` (and the functions in `useCallback`) keeps it stable.
+That is why a context value built inline, such as `<ThemeContext value={{ theme, setTheme }}>`, re-renders every reader whenever the provider's parent renders. Wrapping the object in `useMemo` (and the functions in `useCallback`) keeps it stable. [Chapter 9](09-context-propagation.md) shows how React finds those readers.
 
 ## When it is worth it
 
