@@ -12,7 +12,8 @@
     "06-effects-lifecycle",
     "07-memoization",
     "08-suspense-and-transitions",
-    "09-context-propagation"
+    "09-context-propagation",
+    "10-event-system"
   ],
   "scripts": {
     "build": "npm run build --workspaces --if-present"

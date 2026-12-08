@@ -19,6 +19,7 @@ npm run build   # builds every example
 | `07-memoization` | [7](../docs/chapters/07-memoization.md) | When `memo`, `useMemo` and `useCallback` skip work and when they cannot |
 | `08-suspense-and-transitions` | [8](../docs/chapters/08-suspense-and-transitions.md) | Suspense with and without `startTransition`, and `useDeferredValue` |
 | `09-context-propagation` | [9](../docs/chapters/09-context-propagation.md) | Which components re-render on a context change, inline vs memoized values, one context vs two |
+| `10-event-system` | [10](../docs/chapters/10-event-system.md) | Native vs React handler order, `stopPropagation`, portal events, and when click and pointer-move updates are committed |
 
 Use `npm run dev`. Several examples show development-only behaviour or print component names, which production builds minify.
 

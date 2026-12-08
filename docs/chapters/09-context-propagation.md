@@ -102,6 +102,8 @@ All of these are on react.dev; the internals above only explain why they work.
 - **Pass JSX as `children`** to the component that owns the provider's state, so that a value change re-renders only the readers, not everything the provider wraps.
 - **Consider whether you need context at all.** react.dev suggests passing props, or extracting components and passing JSX as `children`, before reaching for context.
 
+A context change usually starts with a state update in an event handler. [Chapter 10](10-event-system.md) covers how React receives that event and when the resulting update is rendered.
+
 ## Run it
 
 Example: [`examples/09-context-propagation`](https://github.com/invincible2511/react-internals-visual-guide/tree/main/examples/09-context-propagation)

@@ -1,6 +1,6 @@
 ---
 title: How React works under the hood - a visual guide to React internals
-description: How React works under the hood - rendering, reconciliation, keys, Fiber, hooks, effects, memoization, Suspense and context, explained with diagrams and examples.
+description: How React works under the hood - rendering, reconciliation, keys, Fiber, hooks, effects, memoization, Suspense, context and events, explained with diagrams and examples.
 ---
 
 # How React works under the hood
@@ -18,6 +18,7 @@ A visual guide to React internals for developers who already use React and want 
 7. [React memo, useMemo and useCallback: when memoization helps](chapters/07-memoization.md): what `memo` compares, context, and React Compiler.
 8. [React Suspense and transitions explained: concurrent rendering](chapters/08-suspense-and-transitions.md): fallbacks, transitions and interruptible rendering.
 9. [How React context works: providers, readers and re-renders](chapters/09-context-propagation.md): the nearest provider, which readers re-render, and how React finds them.
+10. [How React handles events: root listeners, synthetic events and priorities](chapters/10-event-system.md): listeners at the root, propagation through the React tree, and event priorities.
 
 ## How each chapter works
 
