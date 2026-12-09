@@ -1,5 +1,5 @@
 site_name: How React works under the hood
-site_description: A visual guide to React internals - rendering, reconciliation, keys, Fiber, hooks, effects, memoization, Suspense, context and events, with diagrams and runnable examples.
+site_description: A visual guide to React internals - rendering, reconciliation, keys, Fiber, hooks, effects, memoization, Suspense, context, events and external stores, with diagrams and runnable examples.
 site_author: Ajinkya Ashokrao Pawar
 site_url: https://invincible2511.github.io/react-internals-visual-guide/
 repo_url: https://github.com/invincible2511/react-internals-visual-guide
@@ -68,3 +68,4 @@ nav:
       - 8. Suspense and transitions: chapters/08-suspense-and-transitions.md
       - 9. Context and re-renders: chapters/09-context-propagation.md
       - 10. Event system: chapters/10-event-system.md
+      - 11. External stores and tearing: chapters/11-external-stores-and-tearing.md

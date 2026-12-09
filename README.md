@@ -1,6 +1,6 @@
 # How React works under the hood: a visual guide to React internals
 
-How React rendering, reconciliation, keys, Fiber, hooks, effects, memoization, Suspense, transitions, context and the event system actually work, explained with diagrams and small runnable examples. Written for React 19 (checked against React 19.3), with every claim tied to react.dev or, for internals, to the React source.
+How React rendering, reconciliation, keys, Fiber, hooks, effects, memoization, Suspense, transitions, context, the event system and external stores actually work, explained with diagrams and small runnable examples. Written for React 19 (checked against React 19.3), with every claim tied to react.dev or, for internals, to the React source.
 
 Read it as a website: **https://invincible2511.github.io/react-internals-visual-guide/**
 
@@ -22,6 +22,7 @@ Developers who already build things with React and want an accurate mental model
 | 8 | [React Suspense and transitions explained: concurrent rendering](docs/chapters/08-suspense-and-transitions.md) | Fallbacks, keeping old content during a transition, and interruptible rendering. |
 | 9 | [How React context works: providers, readers and re-renders](docs/chapters/09-context-propagation.md) | The nearest provider, why every reader re-renders on a new value, and how React finds readers past `memo`. |
 | 10 | [How React handles events: root listeners, synthetic events and priorities](docs/chapters/10-event-system.md) | One listener per event at the root, propagation through the React tree, and why a click's update renders sooner than a pointer move's. |
+| 11 | [useSyncExternalStore and tearing: external stores in concurrent React](docs/chapters/11-external-stores-and-tearing.md) | Why a store read during a transition can tear the screen, and how React checks snapshots and re-renders synchronously to prevent it. |
 
 Each chapter has a short explanation, Mermaid diagrams (rendered by GitHub and by the site), a runnable example, common misconceptions, self-check questions and references.
 

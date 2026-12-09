@@ -13,7 +13,8 @@
     "07-memoization",
     "08-suspense-and-transitions",
     "09-context-propagation",
-    "10-event-system"
+    "10-event-system",
+    "11-external-stores-and-tearing"
   ],
   "scripts": {
     "build": "npm run build --workspaces --if-present"

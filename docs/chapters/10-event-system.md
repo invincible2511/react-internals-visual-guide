@@ -115,6 +115,8 @@ Every update makes sure a microtask is queued to process the roots ([`ensureRoot
 
 That is the timing the example prints. After a click, a microtask you queue right after `setState` runs after React's microtask, so it already sees the committed DOM. After a pointer move, it still sees the old DOM, and the commit follows in a later task.
 
+Handlers usually update React state. When the state lives outside React instead, in a store that components subscribe to, a change can arrive while a transition is rendering. [Chapter 11](11-external-stores-and-tearing.md) covers what can go wrong then and how `useSyncExternalStore` prevents it.
+
 ## Run it
 
 Example: [`examples/10-event-system`](https://github.com/invincible2511/react-internals-visual-guide/tree/main/examples/10-event-system)
