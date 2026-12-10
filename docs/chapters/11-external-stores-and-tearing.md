@@ -175,3 +175,7 @@ While rendering on a non-blocking lane, each `useSyncExternalStore` call records
 - React blog: [React v18.0, `useSyncExternalStore`](https://react.dev/blog/2022/03/29/react-v18#usesyncexternalstore)
 - React 18 working group: [What is tearing?](https://github.com/reactwg/react-18/discussions/69)
 - React source at v19.3.1: [`ReactFiberHooks.js`](https://github.com/facebook/react/blob/v19.3.1/packages/react-reconciler/src/ReactFiberHooks.js) (the hook, consistency checks, subscription), [`ReactFiberWorkLoop.js`](https://github.com/facebook/react/blob/v19.3.1/packages/react-reconciler/src/ReactFiberWorkLoop.js) (the check before commit and the synchronous retry), [`ReactFiberLane.js`](https://github.com/facebook/react/blob/v19.3.1/packages/react-reconciler/src/ReactFiberLane.js) (blocking lanes)
+
+## Next
+
+[Chapter 12](12-refs-and-commit-order.md) looks at the commit phase more closely: when refs attach and detach, and how that orders against layout and passive effects.

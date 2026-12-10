@@ -69,3 +69,4 @@ nav:
       - 9. Context and re-renders: chapters/09-context-propagation.md
       - 10. Event system: chapters/10-event-system.md
       - 11. External stores and tearing: chapters/11-external-stores-and-tearing.md
+      - 12. Refs and commit order: chapters/12-refs-and-commit-order.md

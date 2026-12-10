@@ -14,7 +14,8 @@
     "08-suspense-and-transitions",
     "09-context-propagation",
     "10-event-system",
-    "11-external-stores-and-tearing"
+    "11-external-stores-and-tearing",
+    "12-refs-and-commit-order"
   ],
   "scripts": {
     "build": "npm run build --workspaces --if-present"

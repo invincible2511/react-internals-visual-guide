@@ -20,6 +20,7 @@ A visual guide to React internals for developers who already use React and want 
 9. [How React context works: providers, readers and re-renders](chapters/09-context-propagation.md): the nearest provider, which readers re-render, and how React finds them.
 10. [How React handles events: root listeners, synthetic events and priorities](chapters/10-event-system.md): listeners at the root, propagation through the React tree, and event priorities.
 11. [useSyncExternalStore and tearing: external stores in concurrent React](chapters/11-external-stores-and-tearing.md): why a store read during a transition can tear, and how React prevents it.
+12. [Refs and the commit phase order: when refs attach and detach](chapters/12-refs-and-commit-order.md): when refs attach and detach relative to layout and passive effects, and what React 19 changes.
 
 ## How each chapter works
 

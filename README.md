@@ -23,6 +23,7 @@ Developers who already build things with React and want an accurate mental model
 | 9 | [How React context works: providers, readers and re-renders](docs/chapters/09-context-propagation.md) | The nearest provider, why every reader re-renders on a new value, and how React finds readers past `memo`. |
 | 10 | [How React handles events: root listeners, synthetic events and priorities](docs/chapters/10-event-system.md) | One listener per event at the root, propagation through the React tree, and why a click's update renders sooner than a pointer move's. |
 | 11 | [useSyncExternalStore and tearing: external stores in concurrent React](docs/chapters/11-external-stores-and-tearing.md) | Why a store read during a transition can tear the screen, and how React checks snapshots and re-renders synchronously to prevent it. |
+| 12 | [Refs and the commit phase order: when refs attach and detach](docs/chapters/12-refs-and-commit-order.md) | When refs attach and detach relative to layout and passive effects, ref cleanup functions, and ref as a prop in React 19. |
 
 Each chapter has a short explanation, Mermaid diagrams (rendered by GitHub and by the site), a runnable example, common misconceptions, self-check questions and references.
 
