@@ -120,3 +120,5 @@ On the fiber, in its `refCleanup` field. It is set when the ref is attached in t
 - react.dev: [Manipulating the DOM with refs](https://react.dev/learn/manipulating-the-dom-with-refs)
 - React blog: [React 19, ref as a prop](https://react.dev/blog/2024/12/05/react-19#ref-as-a-prop) and [cleanup functions for refs](https://react.dev/blog/2024/12/05/react-19#cleanup-functions-for-refs)
 - React source at v19.3.1: [`ReactFiberCommitEffects.js`](https://github.com/facebook/react/blob/v19.3.1/packages/react-reconciler/src/ReactFiberCommitEffects.js) (attach and detach), [`ReactFiberCommitWork.js`](https://github.com/facebook/react/blob/v19.3.1/packages/react-reconciler/src/ReactFiberCommitWork.js) (mutation, layout and passive passes), [`ReactFiberWorkLoop.js`](https://github.com/facebook/react/blob/v19.3.1/packages/react-reconciler/src/ReactFiberWorkLoop.js) (`commitRoot` and the flush functions)
+
+Next: [chapter 13, error boundaries and error propagation](13-error-boundaries.md), which covers what happens when code in a render or an effect throws.

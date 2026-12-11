@@ -22,6 +22,7 @@ npm run build   # builds every example
 | `10-event-system` | [10](../docs/chapters/10-event-system.md) | Native vs React handler order, `stopPropagation`, portal events, and when click and pointer-move updates are committed |
 | `11-external-stores-and-tearing` | [11](../docs/chapters/11-external-stores-and-tearing.md) | A torn screen from reading a store during a transition, the synchronous retry with `useSyncExternalStore`, and store updates inside `startTransition` |
 | `12-refs-and-commit-order` | [12](../docs/chapters/12-refs-and-commit-order.md) | Ref attach and cleanup order against layout and passive effects, a stable vs inline ref callback, and `ref` as a prop |
+| `13-error-boundaries` | [13](../docs/chapters/13-error-boundaries.md) | Render, effect, event handler and async errors against a boundary, a retry that succeeds, an uncaught error, and the three root error callbacks |
 
 Use `npm run dev`. Several examples show development-only behaviour or print component names, which production builds minify.
 

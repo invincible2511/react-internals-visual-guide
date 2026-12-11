@@ -15,7 +15,8 @@
     "09-context-propagation",
     "10-event-system",
     "11-external-stores-and-tearing",
-    "12-refs-and-commit-order"
+    "12-refs-and-commit-order",
+    "13-error-boundaries"
   ],
   "scripts": {
     "build": "npm run build --workspaces --if-present"
