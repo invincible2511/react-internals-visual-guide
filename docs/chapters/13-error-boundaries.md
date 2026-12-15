@@ -134,3 +134,5 @@ Reset the boundary's error state, or change its `key`. Either re-renders the chi
 - react.dev: [`Component`, catching rendering errors](https://react.dev/reference/react/Component#catching-rendering-errors-with-an-error-boundary), [`createRoot` options](https://react.dev/reference/react-dom/client/createRoot#parameters)
 - React blog: [React 19 upgrade guide, error handling changes](https://react.dev/blog/2024/04/25/react-19-upgrade-guide#errors-in-render-are-not-re-thrown)
 - React source at v19.3.1: [`ReactFiberThrow.js`](https://github.com/facebook/react/blob/v19.3.1/packages/react-reconciler/src/ReactFiberThrow.js), [`ReactFiberErrorLogger.js`](https://github.com/facebook/react/blob/v19.3.1/packages/react-reconciler/src/ReactFiberErrorLogger.js), [`ReactFiberWorkLoop.js`](https://github.com/facebook/react/blob/v19.3.1/packages/react-reconciler/src/ReactFiberWorkLoop.js)
+
+Next: [chapter 14](14-actions.md) covers Actions, the async transitions behind forms, useActionState and useOptimistic.

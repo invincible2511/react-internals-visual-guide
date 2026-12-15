@@ -16,7 +16,8 @@
     "10-event-system",
     "11-external-stores-and-tearing",
     "12-refs-and-commit-order",
-    "13-error-boundaries"
+    "13-error-boundaries",
+    "14-actions"
   ],
   "scripts": {
     "build": "npm run build --workspaces --if-present"
