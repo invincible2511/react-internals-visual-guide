@@ -24,6 +24,7 @@ npm run build   # builds every example
 | `12-refs-and-commit-order` | [12](../docs/chapters/12-refs-and-commit-order.md) | Ref attach and cleanup order against layout and passive effects, a stable vs inline ref callback, and `ref` as a prop |
 | `13-error-boundaries` | [13](../docs/chapters/13-error-boundaries.md) | Render, effect, event handler and async errors against a boundary, a retry that succeeds, an uncaught error, and the three root error callbacks |
 | `14-actions` | [14](../docs/chapters/14-actions.md) | Actions running one at a time with `prev` state, a form with `useFormStatus` and field reset, an optimistic list that reverts, and an async transition's pending state |
+| `15-hydration` | [15](../docs/chapters/15-hydration.md) | A matching hydration, a mismatch with and without a Suspense boundary, `suppressHydrationWarning`, and a lazy boundary hydrating after the rest of the page |
 
 Use `npm run dev`. Several examples show development-only behaviour or print component names, which production builds minify.
 

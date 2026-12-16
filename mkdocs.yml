@@ -72,3 +72,4 @@ nav:
       - 12. Refs and commit order: chapters/12-refs-and-commit-order.md
       - 13. Error boundaries: chapters/13-error-boundaries.md
       - 14. Actions: chapters/14-actions.md
+      - 15. Hydration: chapters/15-hydration.md

@@ -26,6 +26,7 @@ Developers who already build things with React and want an accurate mental model
 | 12 | [Refs and the commit phase order: when refs attach and detach](docs/chapters/12-refs-and-commit-order.md) | When refs attach and detach relative to layout and passive effects, ref cleanup functions, and ref as a prop in React 19. |
 | 13 | [Error boundaries: how errors propagate in React 19](docs/chapters/13-error-boundaries.md) | What boundaries catch and do not catch, render vs event handler vs effect errors, retries, and the three root error options. |
 | 14 | [Actions in React 19: async transitions, forms and optimistic updates](docs/chapters/14-actions.md) | Async transitions, the form action prop, useActionState, useFormStatus, useOptimistic, pending state and action ordering. |
+| 15 | [Hydration in React 19: hydrateRoot, mismatches and selective hydration](docs/chapters/15-hydration.md) | renderToString output, hydrateRoot, hydration mismatches, onRecoverableError, suppressHydrationWarning and Suspense. |
 
 Each chapter has a short explanation, Mermaid diagrams (rendered by GitHub and by the site), a runnable example, common misconceptions, self-check questions and references.
 

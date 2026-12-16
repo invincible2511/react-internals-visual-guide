@@ -72,6 +72,8 @@ npm run dev -w 14-actions
 
 Four sections with a shared log. **1.** One button dispatches 1, 2 and 3 to a `useActionState`. The log shows each action starting only after the previous one ends, with `prev` 0, 1, then 3, and the final state is 6. **2.** A form whose input is uncontrolled: while the action runs, the submit button in the child component sees `pending=true` and is disabled, the form component sees `isPending=true`, and when it finishes the input is cleared and the result shown. **3.** An optimistic list: the new item appears immediately marked `(sending)`, then becomes the real item. Type a value starting with `fail` and the action adds nothing, so the optimistic item disappears. **4.** An async transition: `isPending` is `true` for the whole `await`, then a second `startTransition` applies the update and pending ends in the same render. The behaviour described here was checked in a production build.
 
+Next: [chapter 15](15-hydration.md) covers hydration, which attaches React to server-rendered HTML.
+
 ## Common misconceptions
 
 - **"`useFormStatus` works in the component that renders the form."** It only reads the parent form, so use it in a child.

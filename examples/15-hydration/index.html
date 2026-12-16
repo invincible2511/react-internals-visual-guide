@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hydration</title>
+  </head>
+  <body>
+    <h1>Hydration</h1>
+    <section><h2>A. Match</h2><div id="a"></div></section>
+    <section><h2>B. Mismatch, no boundary</h2><div id="b"></div></section>
+    <section><h2>C. suppressHydrationWarning</h2><div id="c"></div></section>
+    <section><h2>D. Selective hydration</h2><div id="d"></div><button id="release">Load boundary code</button></section>
+    <section><h2>E. Mismatch inside Suspense</h2><div id="e"></div></section>
+    <h2>onRecoverableError log</h2>
+    <pre id="log"></pre>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

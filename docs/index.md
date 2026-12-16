@@ -23,6 +23,7 @@ A visual guide to React internals for developers who already use React and want 
 12. [Refs and the commit phase order: when refs attach and detach](chapters/12-refs-and-commit-order.md): when refs attach and detach relative to layout and passive effects, and what React 19 changes.
 13. [Error boundaries: how errors propagate in React 19](chapters/13-error-boundaries.md): what boundaries catch and do not catch, how React retries and unmounts, and the root error options.
 14. [Actions in React 19: async transitions, forms and optimistic updates](chapters/14-actions.md): useActionState, useFormStatus, useOptimistic, and how pending state and ordering work.
+15. [Hydration in React 19: hydrateRoot, mismatches and selective hydration](chapters/15-hydration.md): what hydration reuses, how mismatches are reported and recovered, and selective hydration.
 
 ## How each chapter works
 
