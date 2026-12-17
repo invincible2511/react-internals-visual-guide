@@ -25,6 +25,7 @@ npm run build   # builds every example
 | `13-error-boundaries` | [13](../docs/chapters/13-error-boundaries.md) | Render, effect, event handler and async errors against a boundary, a retry that succeeds, an uncaught error, and the three root error callbacks |
 | `14-actions` | [14](../docs/chapters/14-actions.md) | Actions running one at a time with `prev` state, a form with `useFormStatus` and field reset, an optimistic list that reverts, and an async transition's pending state |
 | `15-hydration` | [15](../docs/chapters/15-hydration.md) | A matching hydration, a mismatch with and without a Suspense boundary, `suppressHydrationWarning`, and a lazy boundary hydrating after the rest of the page |
+| `16-strict-mode` | [16](../docs/chapters/16-strict-mode.md) | The development build double render, double initializers and simulated unmount and remount of effects and ref callbacks, against the production build where none of it runs |
 
 Use `npm run dev`. Several examples show development-only behaviour or print component names, which production builds minify.
 

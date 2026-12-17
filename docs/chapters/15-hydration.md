@@ -78,6 +78,8 @@ npm run dev -w 15-hydration
 
 The page calls `renderToString` in the browser, writes the result into the page as if a server had sent it, then calls `hydrateRoot`. Five sections, each with its own root. **A.** Matching output: the button node is the same node before and after hydration, and it counts clicks. **B.** The server renders "server" and the client "client", with no boundary. The text becomes "client", the button next to it is replaced by a new node, and the log shows error 418. **C.** A different text with `suppressHydrationWarning`: no error, and the text stays "server time". **D.** A Suspense boundary whose code is lazy and held back until you press the button: the counter outside the boundary works at once, while the one inside ignores a click until its code loads, after which it works and is still the original server node. **E.** The same mismatch as B but inside a boundary: error 418 is logged, the boundary's nodes are replaced, and the sibling outside it is the original node. The behaviour described here was checked in a production build, where error messages are minified codes. The example does not claim that an early click in D is replayed after hydration: in this setup it was not.
 
+Next: [chapter 16](16-strict-mode.md) covers StrictMode, the development-only checks that re-run renders, effects and ref callbacks.
+
 ## Common misconceptions
 
 - **"Hydration fixes small differences."** React does not patch text or attributes. It either matches, or client renders the part again.

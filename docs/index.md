@@ -24,6 +24,7 @@ A visual guide to React internals for developers who already use React and want 
 13. [Error boundaries: how errors propagate in React 19](chapters/13-error-boundaries.md): what boundaries catch and do not catch, how React retries and unmounts, and the root error options.
 14. [Actions in React 19: async transitions, forms and optimistic updates](chapters/14-actions.md): useActionState, useFormStatus, useOptimistic, and how pending state and ordering work.
 15. [Hydration in React 19: hydrateRoot, mismatches and selective hydration](chapters/15-hydration.md): what hydration reuses, how mismatches are reported and recovered, and selective hydration.
+16. [StrictMode in React 19: double render, effect remount and ref callbacks](chapters/16-strict-mode.md): what StrictMode adds in development, why, and that production skips it.
 
 ## How each chapter works
 

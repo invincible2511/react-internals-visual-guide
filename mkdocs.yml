@@ -73,3 +73,4 @@ nav:
       - 13. Error boundaries: chapters/13-error-boundaries.md
       - 14. Actions: chapters/14-actions.md
       - 15. Hydration: chapters/15-hydration.md
+      - 16. StrictMode: chapters/16-strict-mode.md

@@ -27,6 +27,7 @@ Developers who already build things with React and want an accurate mental model
 | 13 | [Error boundaries: how errors propagate in React 19](docs/chapters/13-error-boundaries.md) | What boundaries catch and do not catch, render vs event handler vs effect errors, retries, and the three root error options. |
 | 14 | [Actions in React 19: async transitions, forms and optimistic updates](docs/chapters/14-actions.md) | Async transitions, the form action prop, useActionState, useFormStatus, useOptimistic, pending state and action ordering. |
 | 15 | [Hydration in React 19: hydrateRoot, mismatches and selective hydration](docs/chapters/15-hydration.md) | renderToString output, hydrateRoot, hydration mismatches, onRecoverableError, suppressHydrationWarning and Suspense. |
+| 16 | [StrictMode in React 19: double render, effect remount and ref callbacks](docs/chapters/16-strict-mode.md) | What StrictMode runs twice in development, why, and that production builds do none of it. |
 
 Each chapter has a short explanation, Mermaid diagrams (rendered by GitHub and by the site), a runnable example, common misconceptions, self-check questions and references.
 
