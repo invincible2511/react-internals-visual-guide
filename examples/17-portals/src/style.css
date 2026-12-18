@@ -1,0 +1,7 @@
+body { font-family: system-ui, sans-serif; margin: 2rem auto; max-width: 42rem; padding: 0 1rem; }
+button { margin: 0 0.5rem 0.5rem 0; padding: 0.4rem 0.8rem; }
+section { border-top: 1px solid #ccc; padding: 0.5rem 0; }
+pre { background: #f4f4f4; padding: 0.75rem; min-height: 6rem; white-space: pre-wrap; }
+.clip { position: relative; overflow: hidden; height: 3rem; border: 1px solid #999; padding: 0.5rem; }
+.tip { position: absolute; top: 2.5rem; left: 1rem; width: 10rem; height: 3rem; background: #fe9; border: 1px solid #333; z-index: 5; }
+.tip.floating { position: fixed; top: 12rem; left: 20rem; }

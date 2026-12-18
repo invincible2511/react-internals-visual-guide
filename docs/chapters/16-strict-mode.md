@@ -133,3 +133,5 @@ No. It is an implementation detail of the reconciler. The behaviour on react.dev
 
 - react.dev: [`StrictMode`](https://react.dev/reference/react/StrictMode), [Keeping components pure](https://react.dev/learn/keeping-components-pure), [Synchronizing with effects](https://react.dev/learn/synchronizing-with-effects)
 - React source at v19.3.1: [`ReactTypeOfMode.js`](https://github.com/facebook/react/blob/v19.3.1/packages/react-reconciler/src/ReactTypeOfMode.js), [`ReactFiberHooks.js`](https://github.com/facebook/react/blob/v19.3.1/packages/react-reconciler/src/ReactFiberHooks.js), [`ReactFiberWorkLoop.js`](https://github.com/facebook/react/blob/v19.3.1/packages/react-reconciler/src/ReactFiberWorkLoop.js)
+
+Next: [chapter 17](17-portals.md) covers portals, which render children into another DOM node while events and context keep following the React tree.

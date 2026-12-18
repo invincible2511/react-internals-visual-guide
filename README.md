@@ -28,6 +28,7 @@ Developers who already build things with React and want an accurate mental model
 | 14 | [Actions in React 19: async transitions, forms and optimistic updates](docs/chapters/14-actions.md) | Async transitions, the form action prop, useActionState, useFormStatus, useOptimistic, pending state and action ordering. |
 | 15 | [Hydration in React 19: hydrateRoot, mismatches and selective hydration](docs/chapters/15-hydration.md) | renderToString output, hydrateRoot, hydration mismatches, onRecoverableError, suppressHydrationWarning and Suspense. |
 | 16 | [StrictMode in React 19: double render, effect remount and ref callbacks](docs/chapters/16-strict-mode.md) | What StrictMode runs twice in development, why, and that production builds do none of it. |
+| 17 | [Portals in React 19: createPortal, event bubbling, context and the Fiber tree](docs/chapters/17-portals.md) | Rendering into another DOM node while events and context follow the React tree, focus and stacking, and the HostPortal fiber. |
 
 Each chapter has a short explanation, Mermaid diagrams (rendered by GitHub and by the site), a runnable example, common misconceptions, self-check questions and references.
 

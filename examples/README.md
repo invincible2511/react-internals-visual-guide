@@ -26,6 +26,7 @@ npm run build   # builds every example
 | `14-actions` | [14](../docs/chapters/14-actions.md) | Actions running one at a time with `prev` state, a form with `useFormStatus` and field reset, an optimistic list that reverts, and an async transition's pending state |
 | `15-hydration` | [15](../docs/chapters/15-hydration.md) | A matching hydration, a mismatch with and without a Suspense boundary, `suppressHydrationWarning`, and a lazy boundary hydrating after the rest of the page |
 | `16-strict-mode` | [16](../docs/chapters/16-strict-mode.md) | The development build double render, double initializers and simulated unmount and remount of effects and ref callbacks, against the production build where none of it runs |
+| `17-portals` | [17](../docs/chapters/17-portals.md) | A portal into a node outside the root: DOM position, click bubbling to React parents, context, tab order, clipping, and the HostPortal fiber path |
 
 Use `npm run dev`. Several examples show development-only behaviour or print component names, which production builds minify.
 
