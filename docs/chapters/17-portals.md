@@ -125,3 +125,5 @@ No. It is an implementation detail of the reconciler. The behaviour on react.dev
 
 - react.dev: [`createPortal`](https://react.dev/reference/react-dom/createPortal), [Passing data deeply with context](https://react.dev/learn/passing-data-deeply-with-context)
 - React source at v19.3.1: [`ReactPortal.js`](https://github.com/facebook/react/blob/v19.3.1/packages/react-reconciler/src/ReactPortal.js), [`ReactWorkTags.js`](https://github.com/facebook/react/blob/v19.3.1/packages/react-reconciler/src/ReactWorkTags.js), [`ReactFiberBeginWork.js`](https://github.com/facebook/react/blob/v19.3.1/packages/react-reconciler/src/ReactFiberBeginWork.js), [`ReactFiberCommitWork.js`](https://github.com/facebook/react/blob/v19.3.1/packages/react-reconciler/src/ReactFiberCommitWork.js)
+
+Next: [chapter 18](18-profiler.md) covers the Profiler API and how to measure render cost, including why memoization separates actual from base duration.

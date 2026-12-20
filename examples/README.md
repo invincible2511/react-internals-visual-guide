@@ -27,6 +27,7 @@ npm run build   # builds every example
 | `15-hydration` | [15](../docs/chapters/15-hydration.md) | A matching hydration, a mismatch with and without a Suspense boundary, `suppressHydrationWarning`, and a lazy boundary hydrating after the rest of the page |
 | `16-strict-mode` | [16](../docs/chapters/16-strict-mode.md) | The development build double render, double initializers and simulated unmount and remount of effects and ref callbacks, against the production build where none of it runs |
 | `17-portals` | [17](../docs/chapters/17-portals.md) | A portal into a node outside the root: DOM position, click bubbling to React parents, context, tab order, clipping, and the HostPortal fiber path |
+| `18-profiler` | [18](../docs/chapters/18-profiler.md) | `<Profiler>` onRender calls for mount, update and nested update, actual against base duration with a memoized child, and the default production build against the profiling build |
 
 Use `npm run dev`. Several examples show development-only behaviour or print component names, which production builds minify.
 

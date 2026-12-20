@@ -26,6 +26,7 @@ A visual guide to React internals for developers who already use React and want 
 15. [Hydration in React 19: hydrateRoot, mismatches and selective hydration](chapters/15-hydration.md): what hydration reuses, how mismatches are reported and recovered, and selective hydration.
 16. [StrictMode in React 19: double render, effect remount and ref callbacks](chapters/16-strict-mode.md): what StrictMode adds in development, why, and that production skips it.
 17. [Portals in React 19: createPortal, event bubbling, context and the Fiber tree](chapters/17-portals.md): rendering into another DOM node while events and context follow the React tree.
+18. [Measuring render performance in React 19: the Profiler API](chapters/18-profiler.md): what onRender reports, actual against base duration, and the profiling build.
 
 ## How each chapter works
 

@@ -75,3 +75,4 @@ nav:
       - 15. Hydration: chapters/15-hydration.md
       - 16. StrictMode: chapters/16-strict-mode.md
       - 17. Portals: chapters/17-portals.md
+      - 18. Profiler: chapters/18-profiler.md

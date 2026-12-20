@@ -20,7 +20,8 @@
     "14-actions",
     "15-hydration",
     "16-strict-mode",
-    "17-portals"
+    "17-portals",
+    "18-profiler"
   ],
   "scripts": {
     "build": "npm run build --workspaces --if-present"
