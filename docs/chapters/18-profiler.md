@@ -160,6 +160,8 @@ No. It fires only when something inside its subtree commits an update.
 No. It is an implementation detail. `baseDuration` as passed to `onRender` is the documented part.
 </details>
 
+Next: [chapter 19](19-activity.md) covers `<Activity>`, which hides UI while keeping its state.
+
 ## References
 
 - react.dev: [`<Profiler>`](https://react.dev/reference/react/Profiler), [`memo`](https://react.dev/reference/react/memo), [React Developer Tools](https://react.dev/learn/react-developer-tools)

@@ -28,6 +28,7 @@ npm run build   # builds every example
 | `16-strict-mode` | [16](../docs/chapters/16-strict-mode.md) | The development build double render, double initializers and simulated unmount and remount of effects and ref callbacks, against the production build where none of it runs |
 | `17-portals` | [17](../docs/chapters/17-portals.md) | A portal into a node outside the root: DOM position, click bubbling to React parents, context, tab order, clipping, and the HostPortal fiber path |
 | `18-profiler` | [18](../docs/chapters/18-profiler.md) | `<Profiler>` onRender calls for mount, update and nested update, actual against base duration with a memoized child, and the default production build against the profiling build |
+| `19-activity` | [19](../docs/chapters/19-activity.md) | The same panel under `<Activity>`, conditional rendering and CSS hiding, with an effect log showing which keep state and which clean up effects |
 
 Use `npm run dev`. Several examples show development-only behaviour or print component names, which production builds minify.
 
