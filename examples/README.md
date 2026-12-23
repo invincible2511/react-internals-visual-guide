@@ -29,6 +29,7 @@ npm run build   # builds every example
 | `17-portals` | [17](../docs/chapters/17-portals.md) | A portal into a node outside the root: DOM position, click bubbling to React parents, context, tab order, clipping, and the HostPortal fiber path |
 | `18-profiler` | [18](../docs/chapters/18-profiler.md) | `<Profiler>` onRender calls for mount, update and nested update, actual against base duration with a memoized child, and the default production build against the profiling build |
 | `19-activity` | [19](../docs/chapters/19-activity.md) | The same panel under `<Activity>`, conditional rendering and CSS hiding, with an effect log showing which keep state and which clean up effects |
+| `20-use-effect-event` | [20](../docs/chapters/20-use-effect-event.md) | The same chat Effect written three ways: a stale closure, a reconnect on every theme change, and an Effect Event that reads the latest theme without reconnecting |
 
 Use `npm run dev`. Several examples show development-only behaviour or print component names, which production builds minify.
 

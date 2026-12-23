@@ -22,7 +22,8 @@
     "16-strict-mode",
     "17-portals",
     "18-profiler",
-    "19-activity"
+    "19-activity",
+    "20-use-effect-event"
   ],
   "scripts": {
     "build": "npm run build --workspaces --if-present"

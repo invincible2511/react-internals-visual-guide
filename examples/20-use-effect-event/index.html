@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>useEffectEvent</title>
+  </head>
+  <body>
+    <h1>useEffectEvent</h1>
+    <div id="root"></div>
+    <h2>Stale effect, deps [room]</h2>
+    <pre id="stale-log"></pre>
+    <h2>Plain effect, deps [room, theme]</h2>
+    <pre id="deps-log"></pre>
+    <h2>Effect Event, deps [room]</h2>
+    <pre id="event-log"></pre>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

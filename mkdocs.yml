@@ -77,3 +77,4 @@ nav:
       - 17. Portals: chapters/17-portals.md
       - 18. Profiler: chapters/18-profiler.md
       - 19. Activity: chapters/19-activity.md
+      - 20. useEffectEvent: chapters/20-use-effect-event.md

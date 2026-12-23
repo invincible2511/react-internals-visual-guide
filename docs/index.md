@@ -28,6 +28,7 @@ A visual guide to React internals for developers who already use React and want 
 17. [Portals in React 19: createPortal, event bubbling, context and the Fiber tree](chapters/17-portals.md): rendering into another DOM node while events and context follow the React tree.
 18. [Measuring render performance in React 19: the Profiler API](chapters/18-profiler.md): what onRender reports, actual against base duration, and the profiling build.
 19. [Activity in React 19.2: hiding UI without losing state](chapters/19-activity.md): visible and hidden modes, effect cleanup, and how it differs from conditional rendering and CSS hiding.
+20. [useEffectEvent in React 19.2: latest values without restarting an Effect](chapters/20-use-effect-event.md): stale closures, over-reconnecting Effects, the rules for Effect Events, and how they differ from useCallback and refs.
 
 ## How each chapter works
 

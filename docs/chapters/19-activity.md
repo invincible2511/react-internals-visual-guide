@@ -136,3 +136,5 @@ No. It is an implementation detail. `mode` is the documented interface.
 
 - react.dev: [`<Activity>`](https://react.dev/reference/react/Activity), [`<Suspense>`](https://react.dev/reference/react/Suspense), [`useEffect`](https://react.dev/reference/react/useEffect)
 - React source at v19.3.1: [`ReactFiberBeginWork.js`](https://github.com/facebook/react/blob/v19.3.1/packages/react-reconciler/src/ReactFiberBeginWork.js), [`ReactFiberLane.js`](https://github.com/facebook/react/blob/v19.3.1/packages/react-reconciler/src/ReactFiberLane.js), [`ReactFiberCommitWork.js`](https://github.com/facebook/react/blob/v19.3.1/packages/react-reconciler/src/ReactFiberCommitWork.js)
+
+Next: [chapter 20, useEffectEvent](20-use-effect-event.md), on reading the latest props and state in an Effect without restarting it.

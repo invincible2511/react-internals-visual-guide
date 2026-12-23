@@ -31,6 +31,7 @@ Developers who already build things with React and want an accurate mental model
 | 17 | [Portals in React 19: createPortal, event bubbling, context and the Fiber tree](docs/chapters/17-portals.md) | Rendering into another DOM node while events and context follow the React tree, focus and stacking, and the HostPortal fiber. |
 | 18 | [Measuring render performance in React 19: the Profiler API, actualDuration and baseDuration](docs/chapters/18-profiler.md) | What onRender reports, how memoization separates actual from base duration, why profiling is off in default production builds, and how DevTools uses the same timings. |
 | 19 | [Activity in React 19.2: hidden subtrees that keep state, clean up effects and render at low priority](docs/chapters/19-activity.md) | How mode visible and hidden differ from conditional rendering and CSS hiding, using one panel built all three ways. |
+| 20 | [useEffectEvent in React 19.2: reading the latest props and state in an Effect without restarting it](docs/chapters/20-use-effect-event.md) | Stale closures and over-reconnecting Effects, how an Effect Event sees the latest values, its rules, and how it differs from useCallback and refs. |
 
 Each chapter has a short explanation, Mermaid diagrams (rendered by GitHub and by the site), a runnable example, common misconceptions, self-check questions and references.
 
