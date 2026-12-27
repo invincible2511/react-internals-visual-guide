@@ -34,8 +34,8 @@ function ChatRoom({ room, theme }) {
 }
 ```
 
-!!! note
-    `useEffectEvent` was added in React 19.2. This guide's examples use React 19.3.1. Older versions of eslint-plugin-react-hooks do not know about it, so use a current one.
+> [!NOTE]
+> `useEffectEvent` was added in React 19.2. This guide's examples use React 19.3.1. Older versions of eslint-plugin-react-hooks do not know about it, so use a current one.
 
 ## The two problems
 

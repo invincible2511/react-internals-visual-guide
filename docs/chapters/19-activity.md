@@ -26,8 +26,8 @@ import { Activity } from 'react';
 </Activity>
 ```
 
-!!! note
-    `<Activity>` was added in React 19.2. This guide's examples use React 19.3.1.
+> [!NOTE]
+> `<Activity>` was added in React 19.2. This guide's examples use React 19.3.1.
 
 ## Three ways to take UI away
 

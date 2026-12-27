@@ -21,11 +21,14 @@ Chapters live in `docs/chapters/` and are the single source for both GitHub and 
 - **Plain tone.** Sentence case headings, no emoji, no hype.
 - Link to examples with absolute GitHub URLs (`https://github.com/invincible2511/react-internals-visual-guide/tree/main/examples/...`), because `examples/` is outside the site's docs folder.
 
+- Notes use GitHub alerts (`> [!NOTE]`), which render on GitHub and as notes on the site.
+
+A new chapter needs no site configuration: the sidebar, numbering, social image and structured data come from the file name and front matter.
+
 Check the site builds:
 
 ```bash
-pip install -r requirements-docs.txt
-mkdocs build --strict
+cd website && npm ci && npm run build
 ```
 
 ## Changing an example

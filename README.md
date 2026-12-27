@@ -54,12 +54,14 @@ Chapters 3 and 5 include small inspectors that read React's private fiber fields
 
 ## Building the site locally
 
+The site is built with [Astro Starlight](https://starlight.astro.build/) from the `docs/` directory, which is also what GitHub shows, so there is one copy of every chapter. It needs Node.js 22.23 or later.
+
 ```bash
-python -m venv .venv
-. .venv/bin/activate            # on Windows: .venv\Scripts\activate
-pip install -r requirements-docs.txt
-mkdocs serve                    # http://127.0.0.1:8000
-mkdocs build --strict           # what CI runs
+cd website
+npm ci
+npx playwright install chromium   # draws the diagrams at build time
+npm run dev                       # http://localhost:4321/react-internals-visual-guide/
+npm run build                     # what CI runs; also checks every link
 ```
 
 ## Accuracy

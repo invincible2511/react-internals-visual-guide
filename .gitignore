@@ -2,9 +2,6 @@ node_modules/
 dist/
 dist-profiling/
 .next/
-site/
-.venv/
-venv/
 *.log
 .DS_Store
 Thumbs.db

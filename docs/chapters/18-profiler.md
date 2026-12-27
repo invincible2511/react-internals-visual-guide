@@ -34,8 +34,8 @@ function onRender(id, phase, actualDuration, baseDuration, startTime, commitTime
 </Profiler>
 ```
 
-!!! note
-    All durations are in milliseconds and depend on the machine, the browser and what else is running. Compare numbers taken on the same machine, and read the relationships (smaller, larger, roughly equal) rather than the values.
+> [!NOTE]
+> All durations are in milliseconds and depend on the machine, the browser and what else is running. Compare numbers taken on the same machine, and read the relationships (smaller, larger, roughly equal) rather than the values.
 
 ## Actual against base
 

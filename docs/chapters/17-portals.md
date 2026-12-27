@@ -54,8 +54,8 @@ In the example, a card has `onClick` and sits inside a theme provider. It render
 - **Tab order.** Tabbing follows the DOM. The dialog's buttons come after the card's last button, even though the portal is earlier in the JSX, and before a button placed after `#modal-root`. Nothing moves focus into the dialog for you; a real dialog has to do that and trap focus itself, or use the [`<dialog>` element](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/dialog).
 - **Clipping.** A tip positioned inside a card with `overflow: hidden` is cut off, and the point at its bottom edge hits another element. A tip rendered through a portal into `document.body` receives the pointer at its centre.
 
-!!! note
-    A portal does not escape stacking by itself. It gives the content a new DOM parent, so it is no longer inside the old parent's clipping or stacking context. Where it then stacks is decided by its new surroundings and its own `z-index`.
+> [!NOTE]
+> A portal does not escape stacking by itself. It gives the content a new DOM parent, so it is no longer inside the old parent's clipping or stacking context. Where it then stacks is decided by its new surroundings and its own `z-index`.
 
 ## Under the hood: a portal is a HostPortal fiber
 

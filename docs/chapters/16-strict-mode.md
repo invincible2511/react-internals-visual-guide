@@ -57,8 +57,8 @@ In a production build the same page logs `render`, `useState initializer`, `useM
 
 Two things follow from this. A component that mutates something outside itself in render, such as pushing to a shared array, will do it twice, and the second call is the bug the double render is there to show. And an effect that subscribes without unsubscribing will leave two subscriptions after mount.
 
-!!! note
-    The log in the example shows a ref cleanup and attach again after each state update, in both builds. That is not StrictMode. The ref callback is an inline function, which is a new function every render, so React detaches and attaches it. This is the behaviour covered in [chapter 12](12-refs-and-commit-order.md).
+> [!NOTE]
+> The log in the example shows a ref cleanup and attach again after each state update, in both builds. That is not StrictMode. The ref callback is an inline function, which is a new function every render, so React detaches and attaches it. This is the behaviour covered in [chapter 12](12-refs-and-commit-order.md).
 
 ## Under the hood: where React does this
 
