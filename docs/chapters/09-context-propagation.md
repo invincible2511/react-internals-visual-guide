@@ -5,6 +5,14 @@ description: How React context works - how readers find the nearest provider, wh
 
 # How React context works: providers, readers and re-renders
 
+> [!TIP]
+> **In one minute**
+>
+> - Context passes a value to every component below a provider, without passing props through each level. A reader gets the nearest provider above it.
+> - When the provider gets a new value (compared with `Object.is`), every component that reads that context re-renders, even one wrapped in `memo`.
+> - A reader depends on the whole value. If it uses only `user` and `color` changes, it still re-renders.
+> - So keep the value stable with `useMemo` and `useCallback`, and split values that change separately into separate contexts.
+
 Context lets a component pass a value to every component below it without threading props through each level. That part is simple. The questions that come up in practice are about re-renders: which components render when the value changes, why `memo` does not stop them, and why a component that only uses one field re-renders when another field changes. This chapter answers them from the public rules first, then shows how React finds the readers inside the fiber tree.
 
 ## Providing and reading a value

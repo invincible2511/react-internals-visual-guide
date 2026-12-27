@@ -5,6 +5,14 @@ description: How the Profiler component reports render timings through onRender,
 
 # The Profiler: measure what a render costs
 
+> [!TIP]
+> **In one minute**
+>
+> - The `<Profiler>` component calls your `onRender` function after each commit that updated its part of the tree, with timing numbers.
+> - `actualDuration` is the time spent rendering for this commit. `baseDuration` estimates the cost of rendering the whole subtree with no memoization.
+> - A big gap between the two is the work memoization saved. Compare numbers taken on the same machine, never across machines.
+> - The default production build reports nothing, so use the profiling build when you want to measure real production costs.
+
 React can tell you how long a part of your tree took to render. The `<Profiler>` component wraps a subtree and calls a function after each commit that updated it, with a handful of timings. The React DevTools profiler shows the same kind of numbers. This chapter covers what each argument means, how memoization shows up in them, and why none of it runs in a default production build.
 
 ## What you can rely on

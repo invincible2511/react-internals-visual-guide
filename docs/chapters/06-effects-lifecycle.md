@@ -5,6 +5,14 @@ description: useEffect vs useLayoutEffect explained - when each effect runs, how
 
 # useEffect vs useLayoutEffect: effect timing, cleanup and Strict Mode
 
+> [!TIP]
+> **In one minute**
+>
+> - Effects keep a component in sync with things outside React, such as a timer or a subscription. They run after the commit, never during render.
+> - `useLayoutEffect` runs after the page is updated but before the browser paints. `useEffect` is the default and usually runs after paint.
+> - Before an effect runs again, and when the component goes away, React calls its cleanup with the old values.
+> - So write a cleanup that fully undoes the setup. In development, Strict Mode runs setup, cleanup, setup on mount to check exactly that.
+
 Effects let a component synchronize with something outside React: a subscription, a timer, a non-React widget, the document title. They run after React has committed, never during rendering, and never during server rendering.
 
 ## Where effects sit in an update

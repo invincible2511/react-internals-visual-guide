@@ -13,6 +13,6 @@ export default {
 		dark: { low: '#25224d', mid: '#8b85ff', high: '#d6d3ff' },
 		light: { low: '#e8e6ff', mid: '#5146d8', high: '#2b2378' },
 	},
-	sidebarExtra: [],
+	sidebarExtra: [{ label: 'Start here', items: ['how-to-read'] }],
 	notice: 'Not affiliated with the React team or Meta.',
 };

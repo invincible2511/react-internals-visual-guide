@@ -5,6 +5,14 @@ description: How createPortal renders children into another DOM node while keepi
 
 # Portals: render into another DOM node, stay in the same React tree
 
+> [!TIP]
+> **In one minute**
+>
+> - `createPortal` renders content into a different DOM node, such as `document.body`. Modals, tooltips and menus use it to escape a parent's clipping.
+> - Only its place in the page changes. In the React tree it stays where you wrote it, so events and context still go through its React parents.
+> - Focus, tab order, clipping and stacking follow the DOM, and React does not move focus into a portal for you.
+> - So if clicks inside a modal trigger a parent's `onClick`, stop propagation inside the portal or render the portal from higher up the tree.
+
 `createPortal` renders children into a DOM node that is not where the component sits in the page. Modals, tooltips and menus use it to escape a parent's clipping or stacking. The surprising part is what does not move: the portal's content stays in the React tree, so events and context behave as if it were still inline. This chapter covers what moves, what does not, and how React records it.
 
 ## What you can rely on

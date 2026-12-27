@@ -7,6 +7,8 @@ description: How React works under the hood - rendering, reconciliation, keys, F
 
 A visual guide to React internals for developers who already use React and want an accurate mental model of what happens between `setState` and the pixels on screen. Written for React 19 (checked against 19.3). Every claim about public behaviour links to react.dev; every claim about internals is labelled as such.
 
+New here? Start with [How to read this guide](how-to-read.md).
+
 ## Chapters
 
 1. [How React rendering works: elements, render and commit](chapters/01-render-and-commit.md): rendering calculates the UI; committing changes the DOM, often not at all.

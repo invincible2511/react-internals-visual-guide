@@ -5,6 +5,14 @@ description: How React reconciliation works - how React diffs the element tree, 
 
 # How React reconciliation works: diffing, keys and state
 
+> [!TIP]
+> **In one minute**
+>
+> - After each render, React compares the new tree with the old one to see what changed. This comparison is called reconciliation.
+> - Same component type in the same spot: React keeps it and its state. A different type there: React throws the old one away and starts fresh.
+> - In a list, keys tell React which item is which, so state stays with the right item when items move, appear or disappear.
+> - So give list items a stable, unique key such as an id, and change a key on purpose when you want a component to start over.
+
 After a render, React has a new tree of elements and needs to work out what changed since the last one. That comparison is called reconciliation. It decides two things that you can see: which DOM nodes are reused, and which component state survives.
 
 ## The rules React uses

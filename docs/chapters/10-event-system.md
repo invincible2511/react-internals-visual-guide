@@ -5,6 +5,14 @@ description: How React's event system works - one listener per event at the root
 
 # How React handles events: root listeners, synthetic events and priorities
 
+> [!TIP]
+> **In one minute**
+>
+> - React does not add a listener to every element. It listens once at your app's root and finds your handlers by walking up the React tree.
+> - That is why a native listener on a button runs before its `onClick`, and why clicks inside a portal reach its React parents.
+> - After a click or a key press, the screen is updated before the browser handles the next event. Updates from pointer moves can wait a little.
+> - So if a script listening on `document` misses clicks, look for `e.stopPropagation()`: it stops the native event at the root. Listening in the capture phase avoids that.
+
 Writing `onClick` feels like calling `addEventListener` on that element, but React does something else. It listens once, at the root of your app, and when a native event reaches the root it works out which of your handlers to call by walking the React tree. That one design explains several things that otherwise look odd: why a native listener on a button runs before the button's `onClick`, why `e.stopPropagation()` can silence a listener on `document`, why clicks inside a portal reach a parent that does not contain them in the DOM, and why an update from a click is committed sooner than one from a pointer move.
 
 ## What your handler receives

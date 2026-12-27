@@ -5,6 +5,14 @@ description: How Actions work on the client in React 19, including async transit
 
 # Actions: async transitions, forms and optimistic updates in React 19
 
+> [!TIP]
+> **In one minute**
+>
+> - In React 19, an Action is an async function that runs inside a transition. React tracks it from start to finish.
+> - While it runs, the old UI stays on screen and one pending flag covers every `await`. The result and the end of pending arrive together.
+> - Hooks build on it: `useActionState` holds the result, `useFormStatus` reads the parent form, and `useOptimistic` shows a guess until the Action ends.
+> - Several dispatches to one `useActionState` run one at a time, in order. To show an error inline, return it as state instead of throwing it.
+
 Before React 19, a form submit meant a handler, a few `useState` calls for pending and error state, and care about double submits. React 19 builds that into one idea: an Action is an async function that you run inside a transition. React tracks it from start to finish, so it can report one pending state, keep the old UI on screen, and update everything together when the work is done. This chapter covers the pieces on the client: async transitions, the form `action` prop, `useActionState`, `useFormStatus` and `useOptimistic`, and what React guarantees about pending state and ordering.
 
 ## What you can rely on

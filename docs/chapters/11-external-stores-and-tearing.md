@@ -5,6 +5,14 @@ description: Why reading a mutable store during a concurrent render can tear the
 
 # useSyncExternalStore and tearing: external stores in concurrent React
 
+> [!TIP]
+> **In one minute**
+>
+> - Data kept outside React, such as a state library's store, can change in the middle of a render that pauses between components.
+> - Then one screen can show two versions of the same data at once. This is called tearing.
+> - `useSyncExternalStore` prevents it: before committing, React checks the store again and, if it changed, redoes the render without pausing.
+> - So read external stores through that hook (your state library usually does), and make `getSnapshot` return the same value until the data changes.
+
 Not all state lives in React. A state library keeps its own store, a module can hold a mutable object, and the browser has values such as `navigator.onLine`. React cannot see when these change, so components have to subscribe to them. In a render that runs to completion without pausing, reading such a value during render gives every component the same answer. Once a render can pause between components ([chapter 8](08-suspense-and-transitions.md)), the value can change in the middle of a render, and one screen can end up showing two versions of the same data. This chapter shows how that happens, what `useSyncExternalStore` promises, and how React 19.3 keeps that promise.
 
 ## How tearing happens

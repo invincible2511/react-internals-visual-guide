@@ -5,6 +5,14 @@ description: React Suspense, useTransition and useDeferredValue explained - how 
 
 # React Suspense and transitions explained: concurrent rendering
 
+> [!TIP]
+> **In one minute**
+>
+> - Some updates are urgent, like typing. Others can wait, like filtering a long list. Transitions mark the second kind so typing stays responsive.
+> - `<Suspense>` shows a fallback while something inside is still loading, but only for sources React knows about, such as `lazy` or `use`.
+> - Inside a transition, React keeps the old content on screen while the new content loads, instead of flashing a spinner.
+> - So wrap a slow tab switch in `startTransition`. And remember that a fetch inside `useEffect` never triggers a Suspense fallback.
+
 Some updates are urgent (a keystroke should appear immediately) and some are not (a list filtered by that keystroke can wait a moment). Some parts of the UI are ready now and some are still loading. Concurrent rendering, Suspense and transitions are React's tools for both situations.
 
 ## Concurrent rendering in one paragraph

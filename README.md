@@ -10,6 +10,8 @@ Developers who already build things with React and want an accurate mental model
 
 ## Chapters
 
+New here? Start with [How to read this guide](docs/how-to-read.md).
+
 | # | Chapter | In one line |
 |---|---|---|
 | 1 | [How React rendering works: elements, render and commit](docs/chapters/01-render-and-commit.md) | Rendering calculates the UI; committing changes the DOM, often not at all. |

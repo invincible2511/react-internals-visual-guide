@@ -5,6 +5,14 @@ description: When React memo, useMemo and useCallback actually help, why inline 
 
 # React memo, useMemo and useCallback: when memoization helps
 
+> [!TIP]
+> **In one minute**
+>
+> - `memo`, `useMemo` and `useCallback` let React skip work when it can tell the inputs did not change since the last render.
+> - That check uses `Object.is`, and an object or function written inline is new on every render, so the skip quietly fails.
+> - A memoized component still re-renders when its own state changes or when a context it reads changes.
+> - So measure before you memoize, and try simpler fixes first, such as moving state down. React Compiler can add memoization for you.
+
 By default, when a component renders, React renders all of its children too. Usually that is cheap ([chapter 1](01-render-and-commit.md): a render is a calculation, not a DOM rebuild). Memoization lets React skip work when it can prove the inputs did not change. It only helps if that proof actually succeeds.
 
 ## The three tools

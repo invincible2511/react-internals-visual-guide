@@ -5,6 +5,14 @@ description: How React hooks work internally - hooks are stored as an ordered li
 
 # How React hooks work: why the rules of hooks exist
 
+> [!TIP]
+> **In one minute**
+>
+> - Hooks have no names or ids. React tells them apart only by the order in which you call them during each render.
+> - For each component, React keeps a list of hook records and hands them out in order: first call, first record, and so on.
+> - If a hook is skipped on some renders, the order shifts. React throws an error, or worse, state quietly lands in the wrong hook.
+> - So call hooks only at the top level of components and custom hooks, not in conditions, loops or after an early `return` (`use` is the one exception).
+
 `useState('Ada')` does not say *which* state it wants. There is no name or id in the call. React tells hooks apart by one thing only: the order in which they are called during a render. The Rules of Hooks exist to keep that order the same every time.
 
 ## One list per component

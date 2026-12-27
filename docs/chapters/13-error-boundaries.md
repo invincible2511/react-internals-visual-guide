@@ -5,6 +5,14 @@ description: Which errors an error boundary catches in React 19, how render, eff
 
 # Error boundaries: how errors propagate in React 19
 
+> [!TIP]
+> **In one minute**
+>
+> - An error boundary is a class component that shows a fallback when something below it throws while rendering or in an effect.
+> - It does not catch errors in event handlers, `setTimeout`, promises or server rendering. Those show up as ordinary errors on `window`.
+> - When a boundary catches an error, React unmounts everything inside it, siblings included, and their state is lost.
+> - So wrap boundaries tightly around the parts that may fail, and report errors with the root options such as `onCaughtError`.
+
 A component that throws should not take down the whole page, and React gives you one tool for that: the error boundary. It does not catch everything, though. Which errors reach a boundary depends on where in the lifecycle they are thrown, and in React 19 you can observe all of them from the root. This chapter covers what boundaries catch, what they leave alone, what React does to the tree when one fires, and the three root options that report errors.
 
 ## What you can rely on

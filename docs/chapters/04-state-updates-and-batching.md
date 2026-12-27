@@ -5,6 +5,14 @@ description: How React state updates work - why setState does not change the val
 
 # How React state updates work: batching and the update queue
 
+> [!TIP]
+> **In one minute**
+>
+> - Calling a `set` function does not change your variable. It queues an update and asks React to render again.
+> - Inside one render, state is a fixed snapshot. Reading it right after calling the setter still gives the old value.
+> - React collects all the updates from one event and handles them in a single render. This is called batching.
+> - So when the next value depends on the last one, pass a function: `setCount(c => c + 1)`. And create new objects instead of changing old ones.
+
 Calling a `set` function does not change any variable. It puts an update in a queue and asks React to render again. Once that clicks, most "my state is one behind" bugs explain themselves.
 
 ## State is a snapshot

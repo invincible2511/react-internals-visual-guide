@@ -5,6 +5,14 @@ description: What StrictMode does in React 19 development builds, including doub
 
 # StrictMode: extra work in development to expose impure code in React 19
 
+> [!TIP]
+> **In one minute**
+>
+> - `<StrictMode>` makes React do extra work in development only, so some bugs show up early. Production builds do none of it.
+> - It calls your components and hook initializers twice, and on mount runs effects and ref callbacks an extra time: setup, cleanup, setup.
+> - State is kept through all of this, and only one of the two render results is committed to the page.
+> - So if something doubles or breaks under StrictMode, look for side effects in render or a cleanup that does not fully undo its setup.
+
 `<StrictMode>` wraps part of your tree and makes React do extra work in development builds so that certain bugs show up early. It renders no UI and has no effect in production. This chapter lists exactly what the extra work is, why it exists, and how to see it for yourself.
 
 ## What you can rely on

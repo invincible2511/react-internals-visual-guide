@@ -5,6 +5,14 @@ description: How React rendering works - what an element is, what the render and
 
 # How React rendering works: elements, render and commit
 
+> [!TIP]
+> **In one minute**
+>
+> - In React, "render" means calling your components to work out what the screen should show. Nothing on the page changes yet.
+> - The commit comes next: React compares the new result with the last one and changes only the parts of the page (the DOM) that differ.
+> - That is why a re-render often changes nothing on the page at all. Typed text and focus stay where they were.
+> - So keep component bodies free of side effects: React may call them more than once, and only the commit touches the page.
+
 Most confusion about React performance starts with one word: "render". In React, rendering means *calling your components to find out what the UI should look like*. Changing the page is a separate, later step called the commit. This chapter separates the two.
 
 ## Elements, components and instances

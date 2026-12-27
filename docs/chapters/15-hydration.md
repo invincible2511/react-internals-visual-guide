@@ -5,6 +5,14 @@ description: How hydration works in React 19, including renderToString output, h
 
 # Hydration: attaching React to server HTML in React 19
 
+> [!TIP]
+> **In one minute**
+>
+> - Server HTML appears fast but does nothing yet. Hydration is the step where React attaches to that HTML and makes it interactive, without rebuilding it.
+> - The client must render exactly what the server sent. If not, React reports a mismatch and redoes that part on the client (the nearest Suspense boundary, or the whole root).
+> - Suspense boundaries hydrate on their own, so the rest of the page can work while one part is still loading.
+> - So render the same output on both sides: move values such as `Date.now()` or anything read from `window` into an effect.
+
 Server-rendered HTML shows up fast but does nothing: no click handlers, no state. Hydration is the step where React takes that existing HTML and makes it interactive, without throwing it away. This chapter covers what `renderToString` produces, what `hydrateRoot` does with it, what happens when the client disagrees with the server, and how Suspense lets parts of the page hydrate on their own.
 
 ## What you can rely on

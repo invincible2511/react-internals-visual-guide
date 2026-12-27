@@ -5,6 +5,14 @@ description: When React attaches and detaches refs, how that orders against layo
 
 # Refs and the commit phase order: when refs attach and detach
 
+> [!TIP]
+> **In one minute**
+>
+> - Refs are set during the commit, not during render. Reading `ref.current` while rendering gives the old value, or `null` the first time.
+> - During the commit, old refs are detached and new ones attached, so by the time your effects run, refs to the elements you render are set.
+> - In React 19 a ref callback can return a cleanup function, and function components get `ref` as a normal prop, so `forwardRef` is no longer needed.
+> - So declare ref callbacks outside the component or wrap them in `useCallback`. An inline one is detached and attached again on every commit.
+
 A ref gives you a DOM node or a component instance, and effects give you a place to use it. Both happen at commit time ([chapter 1](01-render-and-commit.md)), so their order matters: an effect can only use `ref.current` if React has already set it, and cleanup code should not see a node that React has already cleared. This chapter covers the order in which React attaches refs, detaches them and runs layout and passive effects, plus two React 19 changes: ref callbacks can return a cleanup function, and function components receive `ref` as an ordinary prop.
 
 ## What you can rely on

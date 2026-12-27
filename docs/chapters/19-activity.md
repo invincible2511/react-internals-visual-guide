@@ -5,6 +5,14 @@ description: How the Activity component hides part of the UI without unmounting 
 
 # Activity: hide a subtree without losing it
 
+> [!TIP]
+> **In one minute**
+>
+> - `<Activity mode="hidden">` hides part of the UI without removing it. Its state and DOM stay, so it comes back as the user left it.
+> - Unlike CSS hiding, it cleans up the hidden part's effects, so timers and subscriptions stop until it is shown again.
+> - Hidden content can still re-render, but at low priority, after the work the user can see.
+> - So use conditional rendering when state should reset, and Activity when the user should return to where they were without effects running in the background.
+
 Normally you have two ways to take UI off the screen. You can stop rendering it, which throws away its state. Or you can hide it with CSS, which keeps its state but also keeps its effects running. React 19.2 added `<Activity>` as a third option: the subtree is hidden and keeps its state, but its effects are cleaned up until it is shown again. This chapter covers what that means and how the three approaches differ.
 
 ## What you can rely on

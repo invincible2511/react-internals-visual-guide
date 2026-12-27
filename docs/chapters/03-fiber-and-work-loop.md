@@ -5,6 +5,14 @@ description: React Fiber explained with diagrams - what a fiber is, how the curr
 
 # React Fiber explained: the fiber tree and the work loop
 
+> [!TIP]
+> **In one minute**
+>
+> - A fiber is React's private record for each component and DOM node. It remembers state, effects and the matching DOM node between renders.
+> - React keeps two versions of the tree: the one on screen and a draft for the next update. A commit makes the draft the one on screen.
+> - React works through the draft one fiber at a time. A concurrent render can pause between fibers, never inside one, and the commit never pauses.
+> - This is internal and can change in any release, so use it to understand React, not to write code that depends on it.
+
 > **This chapter describes private implementation details.** Fiber is React's internal architecture, not a public API, and react.dev deliberately does not document it. The names below (`beginWork`, `alternate`, and so on) come from the React source and were checked against `react-dom` 19.3.1. They can change in any release. The diagrams are simplified: they leave out priorities, error handling, Suspense and hydration. Nothing in your app should depend on any of this.
 
 The first two chapters described rendering in terms of elements. Elements are thrown away after each render, so React needs something longer-lived to hold state, effects and references to DOM nodes between renders. That something is the **fiber**.

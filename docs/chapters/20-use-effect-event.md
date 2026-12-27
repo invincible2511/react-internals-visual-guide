@@ -5,6 +5,14 @@ description: Why an Effect that reads props or state either goes stale or reconn
 
 # useEffectEvent: read the latest values without re-running the Effect
 
+> [!TIP]
+> **In one minute**
+>
+> - Some values in an Effect should restart it when they change, like a chat room. Others should only be read when something happens, like the theme.
+> - Leave the theme out of the dependencies and it goes stale. Put it in and the chat reconnects every time the theme changes.
+> - `useEffectEvent` wraps that second kind of logic. It always sees the latest props and state, and calling it never restarts the Effect.
+> - So call it only from inside Effects, keep it out of dependency arrays, and do not pass it to other components or hooks.
+
 An Effect often needs two kinds of values. Some should restart it when they change, such as the room a chat connection joins. Others should only be read when something happens, such as the theme used to style a notification. The dependency array cannot tell them apart. React 19.2 added `useEffectEvent` to split the second kind out of the Effect. This chapter covers the two problems it solves, how it behaves, and how it differs from `useCallback` and refs.
 
 ## What you can rely on
