@@ -15,4 +15,10 @@ export default {
 	},
 	sidebarExtra: [{ label: 'Start here', items: ['how-to-read'] }],
 	notice: 'Not affiliated with the React team or Meta.',
+	// Shown in the home page hero and on social images. File: public/mascot.svg.
+	mascot: {
+		alt: 'React logo',
+		credit:
+			'The React logo is shown only to name the topic and belongs to its owners.',
+	},
 };

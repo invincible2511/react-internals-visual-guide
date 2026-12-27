@@ -78,5 +78,6 @@ See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 - Text and diagrams: [CC BY 4.0](LICENSE-DOCS)
 - Code in `examples/` and code snippets: [MIT](LICENSE-CODE)
+- React logo on the website: shown only to name the topic, belongs to its owners and is not covered by the licenses above
 
 React is a trademark of Meta Platforms, Inc. This project is independent and not affiliated with the React team.
